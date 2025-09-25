@@ -1,0 +1,9 @@
+{
+  "commission": 0.0001,
+  "premiumFee": 0.001,
+  "donorThreshold": 0.05,
+  "batchBase": 10,
+  "batchDonor": 25,
+  "batchPremium": 50,
+  "jwtExpirySeconds": 21600
+}
